@@ -12,8 +12,7 @@ st.title("📚 study with ai")
 # 🔑 API Key (PUT YOUR KEY HERE)
 
 
-API_KEY = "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"
-
+API_KEY = st.secrets["API_KEY"]
 # ------------------ SESSION HISTORY ------------------
 if "history" not in st.session_state:
     st.session_state.history = []
